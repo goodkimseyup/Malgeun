@@ -1,0 +1,9 @@
+# 이 파일을 'local.properties'로 복사한 후 API 키를 입력하세요.
+# Copy this file to 'local.properties' and add your API key.
+
+# Android SDK 경로 (자동 생성됨)
+# sdk.dir=C\:\\Users\\YOUR_USERNAME\\AppData\\Local\\Android\\Sdk
+
+# OpenWeather API Key
+# https://openweathermap.org/api 에서 무료로 발급받으세요
+OPENWEATHER_API_KEY=YOUR_API_KEY_HERE

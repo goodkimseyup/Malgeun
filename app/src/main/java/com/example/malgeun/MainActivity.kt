@@ -122,7 +122,7 @@ class MainActivity : AppCompatActivity() {
     private var isKoreaLocation = false  // 한국 위치 여부
 
     // API Keys
-    private val OPENWEATHER_API_KEY = "d983e807e961fcafc19bf05e944a60c6"
+    private val OPENWEATHER_API_KEY = BuildConfig.OPENWEATHER_API_KEY
     
     // ⚠️ 여기에 발급받은 API 키를 입력하세요!
     private val KMA_API_KEY = "YOUR_KMA_API_KEY_HERE"  // 기상청 API 키

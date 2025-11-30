@@ -22,7 +22,7 @@ class WeatherWidgetProvider : AppWidgetProvider() {
     companion object {
         private const val TAG = "WeatherWidget"
         private const val ACTION_REFRESH = "com.example.malgeun.WIDGET_REFRESH"
-        private const val OPENWEATHER_API_KEY = "d983e807e961fcafc19bf05e944a60c6"
+        private const val OPENWEATHER_API_KEY = BuildConfig.OPENWEATHER_API_KEY
         private const val OPENWEATHER_BASE_URL = "https://api.openweathermap.org/data/2.5/"
         private const val PREF_NAME = "MalgeunWeatherPrefs"
         private const val KEY_LAST_LAT = "last_lat"
