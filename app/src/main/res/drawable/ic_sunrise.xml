@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <!-- 태양 -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M12,15c-1.93,0 -3.5,-1.57 -3.5,-3.5S10.07,8 12,8s3.5,1.57 3.5,3.5S13.93,15 12,15z"/>
+    <!-- 지평선 -->
+    <path
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="2"
+        android:strokeLineCap="round"
+        android:pathData="M3,18h18"/>
+    <!-- 화살표 -->
+    <path
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="2"
+        android:strokeLineCap="round"
+        android:pathData="M12,2v4"/>
+    <path
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="2"
+        android:strokeLineCap="round"
+        android:pathData="M9,5l3,-3l3,3"/>
+</vector>

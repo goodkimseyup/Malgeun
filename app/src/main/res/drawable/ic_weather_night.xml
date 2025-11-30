@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="100dp"
+    android:height="100dp"
+    android:viewportWidth="100"
+    android:viewportHeight="100">
+    
+    <!-- 달 -->
+    <path
+        android:fillColor="#FFE082"
+        android:pathData="M60,50 C60,30 45,20 30,25 C35,15 50,10 65,20 C80,30 80,55 70,70 C55,80 35,75 30,60 C45,70 60,60 60,50 Z"/>
+    
+    <!-- 별 -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M80,25 L81,28 L84,28 L82,30 L83,33 L80,31 L77,33 L78,30 L76,28 L79,28 Z"/>
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M25,45 L26,47 L28,47 L27,49 L27,51 L25,50 L23,51 L23,49 L22,47 L24,47 Z"/>
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M75,60 L76,62 L78,62 L77,64 L77,66 L75,65 L73,66 L73,64 L72,62 L74,62 Z"/>
+</vector>

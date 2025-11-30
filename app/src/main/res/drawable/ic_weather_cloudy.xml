@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="100dp"
+    android:height="100dp"
+    android:viewportWidth="100"
+    android:viewportHeight="100">
+    
+    <!-- 구름 -->
+    <path
+        android:fillColor="#B0BEC5"
+        android:pathData="M75,70 C85,70 90,60 85,52 C90,42 82,32 70,35 C65,25 50,25 45,35 C35,30 20,40 25,55 C15,55 15,70 25,70 Z"/>
+</vector>

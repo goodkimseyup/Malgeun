@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">맑은</string>
+    
+    <!-- Messages -->
+    <string name="msg_api_key_required">API 키를 설정해주세요!</string>
+    <string name="msg_location_permission_denied">위치 권한이 거부되었습니다. 서울 날씨를 표시합니다.</string>
+    <string name="msg_location_unavailable">위치를 가져올 수 없습니다. 서울 날씨를 표시합니다.</string>
+    <string name="msg_location_service_error">위치 서비스 오류. 서울 날씨를 표시합니다.</string>
+    <string name="msg_enter_city_name">도시 이름을 입력해주세요.</string>
+    <string name="msg_location_permission_required">위치 권한이 필요합니다.</string>
+    <string name="msg_api_key_invalid">API 키가 유효하지 않습니다. 키를 확인하거나 10분 후 다시 시도하세요.</string>
+    <string name="msg_city_not_found">도시를 찾을 수 없습니다. 영문명으로 다시 시도해보세요.\n예: Seoul, Tokyo, New York</string>
+    <string name="msg_weather_load_error">날씨 정보를 가져올 수 없습니다. (오류: %d)</string>
+    <string name="msg_network_error">네트워크 오류: %s</string>
+    <string name="msg_forecast_load_error">예보 정보를 가져올 수 없습니다.</string>
+    <string name="msg_no_precipitation">%d분 동안 강수 없음</string>
+    
+    <!-- UI Text -->
+    <string name="loading">날씨 로딩 중…</string>
+    <string name="search_hint">도시명 입력 (예: Seoul, Tokyo)</string>
+    <string name="search">검색</string>
+    <string name="feels_like">체감 온도</string>
+    <string name="humidity">습도</string>
+    <string name="wind">바람</string>
+    <string name="uv_index">UV 지수</string>
+    <string name="uv_low">낮음</string>
+    <string name="uv_normal">보통</string>
+    <string name="daily_forecast_title">📅 5일 예보</string>
+    <string name="hourly_forecast_title">시간별 예보</string>
+    
+    <!-- Chart Titles -->
+    <string name="wind_title">바람 (m/s)</string>
+    <string name="precipitation_title">강수</string>
+    <string name="daily">일일</string>
+    
+    <!-- Detail Info -->
+    <string name="detail_info_title">세부사항</string>
+    <string name="dew_point">이슬점</string>
+    <string name="visibility">시계</string>
+    <string name="pressure">기압</string>
+    <string name="cloudiness">구름</string>
+    
+    <!-- Air Quality -->
+    <string name="air_quality_title">대기질</string>
+    <string name="aqi_good">좋음</string>
+    <string name="aqi_fair">양호</string>
+    <string name="aqi_moderate">보통</string>
+    <string name="aqi_poor">나쁨</string>
+    <string name="aqi_very_poor">매우 나쁨</string>
+    <string name="standard_korea">기준: 우리나라</string>
+    <string name="see_details">자세한 내용 ›</string>
+    
+    <!-- Sun Info -->
+    <string name="sun_and_pressure">SUN &amp; 압력</string>
+    <string name="sunrise_sunset_title">일출 · 일몰</string>
+    <string name="sunrise">일출</string>
+    <string name="sunset">일몰</string>
+    <string name="day_length">일조 시간</string>
+    <string name="waning_moon">차가는 달</string>
+    
+    <!-- Wind Direction 16 -->
+    <string name="wind_n">북</string>
+    <string name="wind_nne">북북동</string>
+    <string name="wind_ne">북동</string>
+    <string name="wind_ene">동북동</string>
+    <string name="wind_e">동</string>
+    <string name="wind_ese">동남동</string>
+    <string name="wind_se">남동</string>
+    <string name="wind_sse">남남동</string>
+    <string name="wind_s">남</string>
+    <string name="wind_ssw">남남서</string>
+    <string name="wind_sw">남서</string>
+    <string name="wind_wsw">서남서</string>
+    <string name="wind_w">서</string>
+    <string name="wind_wnw">서북서</string>
+    <string name="wind_nw">북서</string>
+    <string name="wind_nnw">북북서</string>
+    
+    <!-- Time -->
+    <string name="am">오전</string>
+    <string name="pm">오후</string>
+    <string name="morning">아침</string>
+    <string name="evening">저녁</string>
+    <string name="today">오늘</string>
+
+    <!-- Widget -->
+    <string name="widget_name">맑은 날씨</string>
+    <string name="widget_description">현재 날씨를 홈 화면에서 확인하세요</string>
+</resources>

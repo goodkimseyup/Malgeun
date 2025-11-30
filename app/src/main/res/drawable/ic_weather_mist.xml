@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="100dp"
+    android:height="100dp"
+    android:viewportWidth="100"
+    android:viewportHeight="100">
+    
+    <!-- 안개 선들 -->
+    <path
+        android:strokeColor="#B0BEC5"
+        android:strokeWidth="5"
+        android:strokeLineCap="round"
+        android:pathData="M20,30L80,30"/>
+    <path
+        android:strokeColor="#90A4AE"
+        android:strokeWidth="5"
+        android:strokeLineCap="round"
+        android:pathData="M15,45L70,45"/>
+    <path
+        android:strokeColor="#B0BEC5"
+        android:strokeWidth="5"
+        android:strokeLineCap="round"
+        android:pathData="M25,60L85,60"/>
+    <path
+        android:strokeColor="#90A4AE"
+        android:strokeWidth="5"
+        android:strokeLineCap="round"
+        android:pathData="M20,75L75,75"/>
+</vector>

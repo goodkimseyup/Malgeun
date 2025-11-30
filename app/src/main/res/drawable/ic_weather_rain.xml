@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="100dp"
+    android:height="100dp"
+    android:viewportWidth="100"
+    android:viewportHeight="100">
+    
+    <!-- 구름 -->
+    <path
+        android:fillColor="#78909C"
+        android:pathData="M75,50 C85,50 90,40 85,32 C90,22 82,12 70,15 C65,5 50,5 45,15 C35,10 20,20 25,35 C15,35 15,50 25,50 Z"/>
+    
+    <!-- 빗방울 -->
+    <path
+        android:strokeColor="#64B5F6"
+        android:strokeWidth="3"
+        android:strokeLineCap="round"
+        android:pathData="M35,60L30,75"/>
+    <path
+        android:strokeColor="#64B5F6"
+        android:strokeWidth="3"
+        android:strokeLineCap="round"
+        android:pathData="M50,60L45,75"/>
+    <path
+        android:strokeColor="#64B5F6"
+        android:strokeWidth="3"
+        android:strokeLineCap="round"
+        android:pathData="M65,60L60,75"/>
+    <path
+        android:strokeColor="#64B5F6"
+        android:strokeWidth="3"
+        android:strokeLineCap="round"
+        android:pathData="M42,75L37,90"/>
+    <path
+        android:strokeColor="#64B5F6"
+        android:strokeWidth="3"
+        android:strokeLineCap="round"
+        android:pathData="M57,75L52,90"/>
+</vector>

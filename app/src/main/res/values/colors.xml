@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="purple_200">#FFBB86FC</color>
+    <color name="purple_500">#FF6200EE</color>
+    <color name="purple_700">#FF3700B3</color>
+    <color name="teal_200">#FF03DAC5</color>
+    <color name="teal_700">#FF018786</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- 2024 Modern Dark Theme -->
+    <color name="bg_primary">#0D0D0D</color>
+    <color name="bg_secondary">#1A1A1A</color>
+    <color name="bg_card">#1E1E1E</color>
+    <color name="bg_card_elevated">#2A2A2A</color>
+
+    <!-- Accent Colors - Neon/Vibrant -->
+    <color name="accent_primary">#00D4FF</color>
+    <color name="accent_secondary">#7C3AED</color>
+    <color name="accent_gradient_start">#00D4FF</color>
+    <color name="accent_gradient_end">#7C3AED</color>
+
+    <!-- Legacy support -->
+    <color name="blue_primary">#00D4FF</color>
+    <color name="blue_secondary">#38BDF8</color>
+    <color name="light_blue">#7DD3FC</color>
+    <color name="accent_cyan">#00D4FF</color>
+    <color name="accent_purple">#7C3AED</color>
+
+    <!-- Gradient -->
+    <color name="gradient_start">#0D0D0D</color>
+    <color name="gradient_middle">#1A1A1A</color>
+    <color name="gradient_end">#0D0D0D</color>
+
+    <!-- Card & Surface - Glassmorphism -->
+    <color name="card_background">#1A1A1A</color>
+    <color name="card_border">#333333</color>
+    <color name="surface_elevated">#252525</color>
+
+    <!-- Text Colors -->
+    <color name="text_primary">#FFFFFF</color>
+    <color name="text_secondary">#A0A0A0</color>
+    <color name="text_tertiary">#666666</color>
+
+    <!-- Air Quality Colors -->
+    <color name="aqi_good">#00E676</color>
+    <color name="aqi_fair">#C6FF00</color>
+    <color name="aqi_moderate">#FFEA00</color>
+    <color name="aqi_poor">#FF9100</color>
+    <color name="aqi_very_poor">#FF1744</color>
+
+    <!-- Temperature Colors -->
+    <color name="temp_high">#FF6B6B</color>
+    <color name="temp_low">#4CC9F0</color>
+    <color name="temp_warm">#FFB347</color>
+
+    <!-- Chart Colors -->
+    <color name="chart_line_primary">#00D4FF</color>
+    <color name="chart_line_secondary">#7C3AED</color>
+    <color name="chart_fill">#2000D4FF</color>
+    <color name="precipitation">#4CC9F0</color>
+
+    <!-- Status Colors -->
+    <color name="status_info">#00D4FF</color>
+    <color name="status_success">#00E676</color>
+    <color name="status_warning">#FFEA00</color>
+    <color name="status_error">#FF1744</color>
+</resources>

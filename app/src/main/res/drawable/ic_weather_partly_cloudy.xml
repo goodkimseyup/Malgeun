@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="100dp"
+    android:height="100dp"
+    android:viewportWidth="100"
+    android:viewportHeight="100">
+    
+    <!-- 태양 -->
+    <path
+        android:fillColor="#FFD54F"
+        android:pathData="M70,35m-15,0a15,15 0,1 1,30 0a15,15 0,1 1,-30 0"/>
+    
+    <!-- 태양 광선 -->
+    <path
+        android:strokeColor="#FFD54F"
+        android:strokeWidth="3"
+        android:strokeLineCap="round"
+        android:pathData="M70,10L70,18"/>
+    <path
+        android:strokeColor="#FFD54F"
+        android:strokeWidth="3"
+        android:strokeLineCap="round"
+        android:pathData="M95,35L87,35"/>
+    <path
+        android:strokeColor="#FFD54F"
+        android:strokeWidth="3"
+        android:strokeLineCap="round"
+        android:pathData="M88,17L82,23"/>
+    <path
+        android:strokeColor="#FFD54F"
+        android:strokeWidth="3"
+        android:strokeLineCap="round"
+        android:pathData="M88,53L82,47"/>
+    
+    <!-- 구름 -->
+    <path
+        android:fillColor="#ECEFF1"
+        android:pathData="M65,75 C75,75 80,65 75,57 C80,47 72,37 60,40 C55,30 40,30 35,40 C25,35 10,45 15,60 C5,60 5,75 15,75 Z"/>
+</vector>
